@@ -20,6 +20,6 @@ y compiladores, algoritmos, etc.
   Por ahora solo tiene documentación sobre el funcionamiento y sintaxis de las
   expresiones regulares. El objetivo es implementar un autómata de Thompson.
 
-- [Motor wiki](https://github.com/julianweitzman/motor-wiki)
+- [Motor wiki](https://github.com/julianweitzman/motor-wiki).
   Un sistema capas de indexar paginas de una wiki y relacionarlas atraves de
   wiki links. Seria muy similar a lo que hace Obsdian o Wikipedia.
