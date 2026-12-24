@@ -1,4 +1,4 @@
-# Julián Uriel Weitzman
+# weizt0
 
 Soy un estudiante de la especialidad de informática de ORT Argentina. Me interesa la programación de bajo nivel como puede ser los sistemas operativos, interpretes y compiladores, algoritmos, etc.
 
